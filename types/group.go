@@ -50,7 +50,8 @@ type GroupInfo struct {
 	Participants         []GroupParticipant
 	ParticipantCount     int
 
-	MemberAddMode GroupMemberAddMode
+	MemberAddMode          GroupMemberAddMode
+	MemberShareHistoryMode GroupMemberShareGroupHistoryMode
 
 	// Suspended indicates whether the group is currently paused/suspended.
 	Suspended bool
